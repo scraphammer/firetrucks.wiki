@@ -1,0 +1,3 @@
+firetrucks.u is the super cool toolkit for use in Old Unreal's Unreal 227 mod/patch thing. It was written by ebd with the exception of the PawnEnslaver class, which was written by Enzyme. This document was authored by ebd. Any questions regarding the editor API should be sent to ebd via forum post, PM or IRC. Or the UnrealSP.Org Discord server because it's not the stone ages anymore.
+
+Huge thanks to the administrators at UnrealSP.Org for many things over the years. Also a big thanks for the OldUnreal crew for making an awesome unofficial patch to an awesome game.
